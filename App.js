@@ -15,7 +15,7 @@ export default function App() {
     </SafeAreaView>
   );
 }
-
+//comentario aleatorio
 function Header({pagina, setPagina }){
   return (
     <View style={styles.Header}>
